@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>IceCubes for Mac</title>
+    <link>https://github.com/manuaws2026-maker/icecubes-mac</link>
+    <language>en</language>
+    <!-- ITEMS -->
+    <item>
+      <title>IceCubes 1.0.1 (build 5)</title>
+      <pubDate>Mon, 30 Nov 2026 16:54:32 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/manuaws2026-maker/icecubes-mac/releases/tag/v1.0.1-beta.5</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/manuaws2026-maker/icecubes-mac/releases/download/v1.0.1-beta.5/IceCubes-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="uDVebt8Ctfits9qf6JAHTYctxIs6M02KOph04qNTLjeLlQEqyya4dTp1Gl6iN5TEDqYya1Q0S7lKsPuaAOzfDA==" length="8593706" />
+    </item>
+
+  </channel>
+</rss>
