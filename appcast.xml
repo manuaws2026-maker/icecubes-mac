@@ -6,6 +6,16 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>IceCubes 1.1.18 (build 58)</title>
+      <pubDate>Sat, 05 Dec 2026 08:24:25 +0000</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>1.1.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/manuaws2026-maker/icecubes-mac/releases/tag/v1.1.18-beta.58</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/manuaws2026-maker/icecubes-mac/releases/download/v1.1.18-beta.58/IceCubes-1.1.18.dmg" type="application/octet-stream" sparkle:edSignature="0rD6MXOnvwDZnQStt63uDKl+/s2YiffN2jxdCd4tR9Gx+SnI5f46xnMs8/85s4uFpUxDNmCUbuwdSacZlJZZDA==" length="16247016" />
+    </item>
+
+    <item>
       <title>IceCubes 1.1.17 (build 57)</title>
       <pubDate>Sat, 05 Dec 2026 08:05:50 +0000</pubDate>
       <sparkle:version>57</sparkle:version>
