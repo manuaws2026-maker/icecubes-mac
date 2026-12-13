@@ -1,4 +1,4 @@
-# IceCubes for Mac (beta)
+# IceCubes for Mac
 
 AI meeting notes for macOS — no bots join your calls. IceCubes transcribes Google Meet, Zoom, Microsoft Teams
 and in-person conversations from your Mac, then writes clean notes you can search, share and chat with.
@@ -21,7 +21,7 @@ certificate and notarized by Apple.
    - **Accessibility** — to detect meetings and read speaker names in Meet / Zoom / Teams
    - **Screen Recording** (optional) — only if you turn on snapshots of shared screens
 
-## What's in the beta
+## What's in the app
 
 - Automatic meeting detection with a "Take notes" notification
 - Live transcript, your own notes, and AI-enhanced notes with templates
